@@ -9,5 +9,5 @@ for f in $(ls -tr "$dir"/*.jsonl 2>/dev/null); do
     | (.message.content | if type == "string" then . else (map(select(.type == "text") | .text) | join("\n")) end) as $c
     | select($c != "" and ($c | test("^<(local-command|command-name|command-message|system-reminder|task-notification|bash-)") | not))
     | "[\(.timestamp[0:16])] \($c | .[0:1500])"' "$f" 2>/dev/null || true)
-  [ -n "$out" ] && printf '## %s\n%s\n\n' "$(basename "$f" .jsonl)" "$out"
+  if [ -n "$out" ]; then printf '## %s\n%s\n\n' "$(basename "$f" .jsonl)" "$out"; fi
 done
