@@ -6,8 +6,10 @@ disable-model-invocation: true
 
 # Fix the cause
 
-- Find the first place things went wrong and fix it there. A guard, retry, timeout or cap that hides the symptom is not a fix unless the state it handles is legitimate.
-- Ask why the symptom exists before judging a change that removes it.
-- A change made because of an incident or alert fixes that incident's cause in the same change, not in a follow-up.
-- Reviewing someone's fix: restate the problem it solves, then check that it is the real problem.
-- If the cause is outside the change's reach, say so and name where it lives.
+- See the failure happen first: reproduce it, or find it in logs or data.
+- Ask why it happened, answer from evidence, then ask why again. Stop only when the answer is a decision in code or config that was wrong.
+- The cause explains everything you observed. A timing, a count or a repeat you can't explain means you haven't found it yet.
+- A guard, retry, timeout or cap hides a symptom. Use one only where the state it handles is legitimate, and never in place of the cause.
+- Reviewing someone's fix: work out the chain yourself, then check the change ends it.
+- Fix the pattern: find every place that makes the same wrong decision.
+- If the cause lives somewhere else (another repo, another team), it is still part of the fix. Say where it is.

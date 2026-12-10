@@ -6,7 +6,8 @@ disable-model-invocation: true
 
 # Keep scope
 
-- Work that shows up mid-task is a new item, whoever raised it. Park it, say so in one line, and ask whether to fold it in.
-- Don't add work nobody asked for.
-- Minor review findings don't grow the change. List them; do them only if asked.
-- If the task has grown past what it started as, say so before going further.
+- Scope is the goal, not the files. Say the goal in one line before starting.
+- Anything the goal needs is in scope, wherever it lives.
+- Anything beyond the goal is a new item, whoever raised it. Park it in one line and ask before doing it.
+- Minor review findings are beyond the goal unless they block it.
+- If the goal itself changes, say so before going on.
