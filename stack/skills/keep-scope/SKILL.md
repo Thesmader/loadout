@@ -1,6 +1,6 @@
 ---
 name: keep-scope
-description: "Apply when new work shows up mid-task, from the user, a reviewer, another agent or you. Park it and ask before folding it in."
+description: "Apply when new work shows up mid-task, from the user, a reviewer, another agent or you."
 disable-model-invocation: true
 ---
 

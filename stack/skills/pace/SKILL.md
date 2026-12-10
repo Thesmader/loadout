@@ -1,6 +1,6 @@
 ---
 name: pace
-description: "Apply when a task turns out bigger than one sitting, or the user asks for many things at once. Slow down: one item per turn, decisions written down."
+description: "Apply when a task turns out bigger than one sitting, or the user asks for many things at once."
 disable-model-invocation: true
 ---
 

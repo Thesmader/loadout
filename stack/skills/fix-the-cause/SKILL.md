@@ -1,6 +1,6 @@
 ---
 name: fix-the-cause
-description: "Apply to a bug, an incident, or reviewing someone's fix. Fix the first place things went wrong; a guard that hides the symptom is not a fix."
+description: "Apply to a bug, an incident, or reviewing someone's fix."
 disable-model-invocation: true
 ---
 

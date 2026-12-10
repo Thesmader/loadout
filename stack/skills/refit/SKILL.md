@@ -1,6 +1,6 @@
 ---
 name: refit
-description: "Refit the user's loadout rules from their recent agent sessions: find corrections, check which rules fired or were overridden, and propose edits. Use for /refit."
+description: "Apply when the user runs /refit or asks to tune the loadout rules."
 disable-model-invocation: true
 ---
 
