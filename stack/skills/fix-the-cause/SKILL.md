@@ -1,3 +1,9 @@
+---
+name: fix-the-cause
+description: "Apply to a bug, an incident, or reviewing someone's fix. Fix the first place things went wrong; a guard that hides the symptom is not a fix."
+disable-model-invocation: true
+---
+
 # Fix the cause
 
 - Find the first place things went wrong and fix it there. A guard, retry, timeout or cap that hides the symptom is not a fix unless the state it handles is legitimate.
