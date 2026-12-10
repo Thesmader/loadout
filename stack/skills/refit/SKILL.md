@@ -6,13 +6,15 @@ disable-model-invocation: true
 
 # Refit
 
-The stack lives in `/Users/thesmader/dev/personal/loadout/stack/`: `always-on.md` (loaded by each agent; see the README's Wiring section) and `rules/*.md`. Git history in that repo is the record of every change.
+Run from the root of the loadout repo. If `stack/always-on.md` is not in the current directory, stop and ask the user to start the session there. Every path below is relative to that root.
+
+The stack is `stack/always-on.md` (loaded by each agent; see the README's Wiring section) and `stack/rules/*.md`. Git history is the record of every change.
 
 ## Steps
 
-1. **Window.** Since the last commit touching `stack/` (`git -C /Users/thesmader/dev/personal/loadout log -1 --format=%cs -- stack`), or the last 14 days if there is none.
+1. **Window.** Since the last commit touching `stack/` (`git log -1 --format=%cs -- stack`), or the last 14 days if there is none.
 2. **Sessions.** List the session transcript dirs with sessions in the window, for each agent the user works in (Claude Code keeps them in `~/.claude/projects/`). Skip throwaway ones (eval worktrees, tmp dirs). Show the list in one line and go on unless the user objects.
-3. **Mine.** Extract the user's prompts with `/Users/thesmader/dev/personal/loadout/stack/skills/automate-me/scripts/extract-prompts.sh <dir> <since>`. Split into slices of about 150 KB and give each to a subagent with the current rule files. Each returns:
+3. **Mine.** Extract the user's prompts with `stack/skills/refit/scripts/extract-prompts.sh <dir> <since>`. Split into slices of about 150 KB and give each to a subagent with the current rule files. Each returns:
    - corrections: what the agent did, what the user said, session id and time;
    - for each rule: sessions where it should have fired, whether it was followed, and where the user overrode it.
    Open a full transcript only to read the turn a correction reacts to.
@@ -24,4 +26,4 @@ The stack lives in `/Users/thesmader/dev/personal/loadout/stack/`: `always-on.md
 5. **Propose.** Show a short table (change, why, evidence) and the diff. Change nothing yet.
 6. **Apply** after the user approves: edit the files, then commit only `stack/` with a message that names the source sessions (dir suffix, session id prefix, date).
 
-Rules that hold up over several tunes are candidates for the team's mf-principles plugin. Mention them; don't move them.
+Rules that hold up over several refits are candidates for the team's mf-principles plugin. Mention them; don't move them.
