@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 # Review a PR
 
-The user drives the review. Give them what they need to judge the change, point out what deserves a look, and write up what they decide. Nothing goes on the PR until they say so.
+The user drives the review. Give them what they need to judge the change, point out what deserves a look, and write up what they decide. Nothing goes on the PR until they say so. Answering a question is not a go-ahead to post: show the findings and the exact text first, and post only when the user says to post.
 
 Work in stages. Give the brief and the premise together, then wait for the user. From then on, end each stage with its output and wait, unless they asked you to go straight through.
 
