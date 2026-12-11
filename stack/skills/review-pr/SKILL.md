@@ -62,9 +62,11 @@ When the user asks, draft comments from the findings they kept, worded to paste 
 
 ## 6. Learn
 
-When the review is done, list:
+When the review is finished, not just when it is first posted, list:
 - each question the user asked that the brief or the premise should have answered;
 - each finding whose rating the user changed, and what they changed it to;
 - each check the user asked for that you hadn't offered.
+
+If the user corrects something later in the session, add that too.
 
 Add each one to `/Users/thesmader/dev/personal/loadout/stack/skills/review-pr/lessons.md` with the date and the PR. If the same lesson is already there from another PR, propose the edit to this file that would have covered it both times. Prefer changing a line to adding one. Change this file only once the user approves.
