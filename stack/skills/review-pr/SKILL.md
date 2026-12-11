@@ -31,7 +31,7 @@ Does the change solve the problem it names? Say plainly if the answer is no, or 
 
 ## 3. Questions and checks
 
-List what the code alone can't settle. For each, name the check that would settle it and what that check costs: a read-only prod query or log search, a query plan, a test run, a look in another repo. Run a check once the user says yes. Ask the user anything only a person can answer, such as a product rule or a vendor's behaviour. With each question for the user or the author, give your own answer and why.
+List what the code alone can't settle. For each, name the check that would settle it and what that check costs: a read-only prod query or log search, a query plan, a test run, a look in another repo. Offer a check only when its answer could change the code, a rating or the verdict. For each, say which answer would change what. Run a check once the user says yes. Ask the user anything only a person can answer, such as a product rule or a vendor's behaviour. With each question for the user or the author, give your own answer and why.
 
 Judge by how the system is really used: real volume, real failure rates, and who can do what, in what order. Numbers from prod beat the PR's assumptions.
 
@@ -50,7 +50,7 @@ Number the findings, most important first. For each, in a few lines:
 - the fix, preferring one that removes the whole class of bug;
 - your rating: **must-flag**, **fair**, or **found while reviewing** (it was there before this PR).
 
-Leave out style, naming, comments, test polish, anything CI or a lint catches, and anything no path reaches today. A check, a finding or a requested change must be able to change something: the code, a rating or the verdict. If it can't, leave it out. If you're unsure of a rating, say so rather than inflate it.
+Leave out style, naming, comments, test polish, anything CI or a lint catches, and anything no path reaches today. A finding or a requested change must be able to change something: the code, a rating or the verdict. If it can't, leave it out. If you're unsure of a rating, say so rather than inflate it.
 
 The user answers by number (ok, nit, drop, or a question). When they ask a question, trace the flow, answer it, and rate the finding again.
 
