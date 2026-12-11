@@ -50,7 +50,7 @@ Number the findings, most important first. For each, in a few lines:
 - the fix, preferring one that removes the whole class of bug;
 - your rating: **must-flag**, **fair**, or **found while reviewing** (it was there before this PR).
 
-Leave out style, naming, comments, test polish, anything CI or a lint catches, and anything no path reaches today. If you're unsure of a rating, say so rather than inflate it.
+Leave out style, naming, comments, test polish, anything CI or a lint catches, and anything no path reaches today. A check, a finding or a requested change must be able to change something: the code, a rating or the verdict. If it can't, leave it out. If you're unsure of a rating, say so rather than inflate it.
 
 The user answers by number (ok, nit, drop, or a question). When they ask a question, trace the flow, answer it, and rate the finding again.
 
