@@ -6,6 +6,7 @@ My rules and skills for coding agents.
 
 - `stack/always-on.md`: loaded at the start of every session. Standing instructions, then an index of the rules and when each applies.
 - `stack/skills/pace`, `stack/skills/fix-the-cause`, `stack/skills/keep-scope`: one skill per rule. The agent reads a rule when its index entry applies. You can also call one by name, for example `/pace`.
+- `stack/skills/review-pr`: `/review-pr` runs a PR review that you drive: a brief, the premise, questions and checks, numbered findings, then the comments you choose to post. At the end it records what you had to ask or overrule in `lessons.md`, and proposes an edit to the skill once a lesson repeats.
 - `stack/skills/refit`: `/refit` reads recent sessions and proposes changes to the rules. Run it from this repo.
 
 ## Setup
