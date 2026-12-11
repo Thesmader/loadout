@@ -8,7 +8,7 @@ disable-model-invocation: true
 
 The user drives the review. Give them what they need to judge the change, point out what deserves a look, and write up what they decide. Nothing goes on the PR until they say so.
 
-Work in stages. End each stage with its output and wait for the user, unless they asked you to go straight through.
+Work in stages. Give the brief and the premise together, then wait for the user. From then on, end each stage with its output and wait, unless they asked you to go straight through.
 
 ## 1. Brief
 
