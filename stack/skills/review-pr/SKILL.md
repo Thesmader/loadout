@@ -31,7 +31,7 @@ Does the change solve the problem it names? Say plainly if the answer is no, or 
 
 ## 3. Questions and checks
 
-List what the code alone can't settle. For each, name the check that would settle it and what that check costs: a read-only prod query or log search, a query plan, a test run, a look in another repo. Run a check once the user says yes. Ask the user anything only a person can answer, such as a product rule or a vendor's behaviour.
+List what the code alone can't settle. For each, name the check that would settle it and what that check costs: a read-only prod query or log search, a query plan, a test run, a look in another repo. Run a check once the user says yes. Ask the user anything only a person can answer, such as a product rule or a vendor's behaviour. With each question for the user or the author, give your own answer and why.
 
 Judge by how the system is really used: real volume, real failure rates, and who can do what, in what order. Numbers from prod beat the PR's assumptions.
 
@@ -56,7 +56,9 @@ The user answers by number (ok, nit, drop, or a question). When they ask a quest
 
 ## 5. What to post
 
-When the user asks, draft comments from the findings they kept, worded to paste as they are: what is wrong, the proof, and what to do. The verdict follows the findings: request changes for any must-flag, approve otherwise. Post only when the user says so.
+Before drafting, and again before posting, check the PR's latest commit is the one you reviewed. If it moved, read the new commits first.
+
+When the user asks, draft comments from the findings they kept, worded to paste as they are: what is wrong, the proof, and what to do. Write them to https://github.com/t3dotgg/tstack/blob/main/skills/leaving-pr-comments/SKILL.md. The verdict follows the findings: request changes for any must-flag, approve otherwise. Post only when the user says so.
 
 ## 6. Learn
 
