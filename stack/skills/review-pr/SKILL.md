@@ -69,4 +69,4 @@ When the review is finished, not just when it is first posted, list:
 
 If the user corrects something later in the session, add that too.
 
-Add each one to `/Users/thesmader/dev/personal/loadout/stack/skills/review-pr/lessons.md` with the date and the PR. If the same lesson is already there from another PR, propose the edit to this file that would have covered it both times. Prefer changing a line to adding one. Change this file only once the user approves.
+Add each one to `/Users/thesmader/dev/personal/loadout/stack/skills/review-pr/lessons.md` with the date and the PR. If the same lesson is already there from another PR, propose the edit to this file that would have covered it both times. Prefer changing a line to adding one. Change this file only once the user approves, with one commit per change.
