@@ -13,4 +13,5 @@ Each rule is a skill at `/Users/thesmader/dev/personal/loadout/stack/skills/<nam
 - **pace.** The task turns out bigger than one sitting, or the user asks for many things at once.
 - **fix-the-cause.** A bug, an incident, or reviewing someone's fix.
 - **keep-scope.** New work shows up mid-task, from the user, a reviewer, another agent or you.
-- **review-pr.** Reviewing a PR, a branch or someone's change.
+- **review.** Reviewing a PR, a branch, a plan, a doc or someone's change.
+- **design.** Shaping code (a new module, type, state or flow), refactoring, or adding branches to existing code.
