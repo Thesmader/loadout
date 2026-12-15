@@ -59,7 +59,7 @@ Drop what doesn't hold or can't be reached.
 ## 6. Rate, and pick what needs the user
 
 Merge findings with the same root. Rate each:
-- **must-flag:** a defect someone would feel (customers, money, data, security, operations), the PR not reaching its goal, or a design blocker;
+- **must-flag:** a defect someone would feel (customers, money, data, security, operations), the PR not reaching its goal, or a design blocker. On a cleanup or removal PR, code whose only users it deleted is a must-flag: list it all from a search at the head. What a sibling repo keeps goes on the card as an ask for the cleanup's owner;
 - **design note:** a concretely simpler shape that isn't a blocker;
 - **found while reviewing:** it was there before the PR, and it would be must-flag.
 
